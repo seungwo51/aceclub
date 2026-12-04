@@ -157,7 +157,49 @@
     .lineup-card{background:radial-gradient(circle at 50% 0,rgba(255,43,43,.22),transparent 38%),linear-gradient(180deg,rgba(24,10,43,.72),rgba(9,4,16,.92))}
     .lineup-frame{width:min(100%,760px);margin:0 auto}.lineup-frame picture,.lineup-frame img{width:100%}.lineup-frame img{border-radius:22px;border:1px solid rgba(255,255,255,.14);box-shadow:0 0 26px rgba(255,43,43,.18);background:#050209}
     .lineup-note{margin:14px auto 0;width:min(100%,760px);color:#d8cfea;font-size:13px;line-height:1.68;font-weight:700;text-align:center}
-    .open-card{background:radial-gradient(circle at 50% 0,rgba(79,244,255,.18),transparent 40%),linear-gradient(180deg,rgba(24,10,43,.72),rgba(9,4,16,.92))}.open-frame{width:min(100%,760px);margin:0 auto}.open-frame picture,.open-frame img{width:100%}.open-frame img{border-radius:22px;border:1px solid rgba(255,255,255,.14);box-shadow:0 0 28px rgba(79,244,255,.22),0 0 36px rgba(255,43,209,.14);background:#050209}
+    /* 30만원 세트 — 모바일: 포스터 위 · 정보 아래 / PC: 포스터 왼쪽 · 정보 오른쪽 */
+    .set-card{display:grid;margin-bottom:14px;background:radial-gradient(circle at 12% 0,rgba(255,43,43,.22),transparent 46%),linear-gradient(180deg,rgba(24,10,43,.78),rgba(9,4,16,.94))}
+    .set-poster{margin:0;background:#120508}.set-poster picture,.set-poster img{display:block;width:100%}.set-poster img{height:auto}
+    .set-body{display:flex;flex-direction:column;gap:14px;padding:18px 18px 20px}
+    .set-top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+    .set-badge{display:inline-block;margin-bottom:6px;padding:3px 8px;border-radius:999px;background:rgba(255,43,43,.2);border:1px solid rgba(255,90,90,.45);color:#ffd9d9;font-size:11px;font-weight:900;letter-spacing:.12em}
+    .set-title{margin:0;color:#fff;font-size:21px;line-height:1.25;letter-spacing:-.04em;font-weight:900}
+    .set-price{margin:0;flex:0 0 auto;color:var(--gold);font-size:30px;line-height:1;font-weight:950;letter-spacing:-.03em;text-shadow:0 0 18px rgba(255,212,106,.32)}
+    .set-items{margin:0;color:#efe7ff;font-size:15px;line-height:1.6;font-weight:750;word-break:keep-all}
+    .set-days{margin:0;border-top:1px solid rgba(255,255,255,.1)}
+    .set-days div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+    .set-days dt{color:#ff9be9;font-size:14px;font-weight:850}
+    .set-days dd{margin:0;color:#fff;font-size:15px;font-weight:850;text-align:right}
+    .set-note{margin:0;color:#bfb6d7;font-size:13px;line-height:1.6;font-weight:650;word-break:keep-all}
+    @media (min-width:720px){
+      .set-card{grid-template-columns:300px minmax(0,1fr);align-items:stretch}
+      .set-poster{border-right:1px solid rgba(255,255,255,.08)}.set-poster img{height:100%;object-fit:cover}
+      .set-body{justify-content:center;gap:16px;padding:30px 34px}
+      .set-top{display:block}
+      .set-title{font-size:26px}
+      .set-price{margin-top:12px;font-size:50px}
+      .set-items{font-size:16px}
+      .set-days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;border:0}
+      .set-days div{flex-direction:column;align-items:flex-start;gap:4px;padding:14px 16px;border:1px solid rgba(255,255,255,.12);border-radius:16px;background:rgba(255,255,255,.05)}
+      .set-days dt{font-size:13px}.set-days dd{font-size:17px;text-align:left}
+    }
+    @media (min-width:1000px){.set-card{grid-template-columns:340px minmax(0,1fr)}.set-body{padding:36px 44px}.set-title{font-size:28px}.set-price{font-size:58px}}
+
+    /* 예약·오시는 길 — 모바일: 옆으로 넘기는 카드 / PC: 3열 */
+    .info-card{background:radial-gradient(circle at 50% 0,rgba(79,244,255,.14),transparent 42%),linear-gradient(180deg,rgba(24,10,43,.72),rgba(9,4,16,.92))}
+    .info-list{display:flex;gap:12px;margin:0;padding:16px;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:16px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+    .info-list::-webkit-scrollbar{display:none}
+    .info-item{flex:0 0 80%;scroll-snap-align:start}.info-item figure{margin:0}
+    .info-item img{display:block;width:100%;height:auto;border-radius:18px;border:1px solid rgba(255,255,255,.12);background:#050209}
+    .info-item figcaption{display:flex;align-items:baseline;gap:8px;margin-top:10px;padding-left:2px;color:#fff;font-size:15px;font-weight:850}
+    .info-item figcaption span{color:var(--gold);font-size:12px;font-weight:900;letter-spacing:.06em}
+    .info-hint{margin:0;padding:0 16px 16px;color:#bfb6d7;font-size:12px;font-weight:700;text-align:right}
+    @media (min-width:720px){
+      .info-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:22px;overflow:visible}
+      .info-item{min-width:0}
+      .info-item figcaption{justify-content:center;font-size:16px}
+      .info-hint{display:none}
+    }
     @keyframes locationCardPulse{0%,100%{box-shadow:0 0 0 rgba(255,43,209,0)}50%{box-shadow:0 0 28px rgba(255,43,209,.18),0 0 22px rgba(79,244,255,.12)}}
     @keyframes mapFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
     @keyframes mapIconPulse{0%,100%{transform:scale(1);filter:drop-shadow(0 0 0 rgba(255,43,209,0))}50%{transform:scale(1.06);filter:drop-shadow(0 0 18px rgba(255,43,209,.46))}}
@@ -292,7 +334,7 @@
         <a href="#menu">PRICE</a>
         <a href="#lineup">DJ</a>
         <a href="#floor">MAP</a>
-        <a href="#open">OPEN</a>
+        <a href="#info">INFO</a>
         <a href="#location">LOCATION</a>
         <a href="#qna">QNA</a>
       </nav>
@@ -367,6 +409,28 @@
           <h2 id="menu-title">Menu &amp; Price</h2>
           <p class="desc">에이스 클럽의 주류와 가격구성 메뉴판 사진을 안내합니다. 전광판, 사진, 샴걸, 연출곡 등 요소는 메뉴판 사진 밑에 있는 가이드에 따라 달라질 수 있으며, 리큐르와 샴페인 또는 데킬라와 샴페인으로 혼합하여 주류를 구성하여 클러빙 하시는 것을 추천드립니다.</p>
         </div>
+        <div class="panel set-card" id="event-set">
+          <figure class="set-poster">
+            <picture>
+              <img src="assets/special-event-set-300.webp" width="1024" height="1536" loading="lazy" decoding="async" alt="ACE CLUB SEOUL 스페셜 이벤트 세트 30만원, 보드카(볼스 핑크)·데킬라·샴페인 각 1병">
+            </picture>
+          </figure>
+          <div class="set-body">
+            <div class="set-top">
+              <div>
+                <span class="set-badge">NEW</span>
+                <h3 class="set-title">가성비 세트</h3>
+              </div>
+              <p class="set-price">30만원</p>
+            </div>
+            <p class="set-items">보드카(볼스 핑크), 데킬라, 샴페인 한 병씩 들어갑니다.</p>
+            <dl class="set-days">
+              <div><dt>T존</dt><dd>화 · 수 · 목 · 일</dd></div>
+              <div><dt>스페이스 · 힙존</dt><dd>토요일</dd></div>
+            </dl>
+            <p class="set-note">그날 남은 자리에 따라 달라질 수 있어서, 오시기 전에 카톡이나 문자로 한 번 물어봐 주세요.</p>
+          </div>
+        </div>
         <div class="panel panel-pad">
           <div class="carousel menu-carousel" data-carousel="menu" aria-roledescription="carousel" aria-label="에이스 클럽 메뉴 이미지">
             <button class="car-btn prev" type="button" aria-label="이전 메뉴">‹</button>
@@ -403,7 +467,7 @@
           <div class="lineup-frame">
             <picture>
               <source srcset="assets/라인업-2026-05-19.webp" type="image/webp">
-              <img src="assets/라인업-2026-05-19.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="2026년 5월 19일 화요일 ACE CLUB SEOUL DJ 라인업 타임테이블">
+              <img src="assets/라인업-2026-05-19.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="2026년 12월 4일 금요일 ACE CLUB SEOUL NIGHT SHIFT DJ 라인업 타임테이블">
             </picture>
           </div>
         </div>
@@ -453,19 +517,19 @@
       </div>
     </section>
 
-    <section id="open" aria-labelledby="open-title">
+    <section id="info" aria-labelledby="info-title">
       <div class="wrap">
         <div class="section-head">
-          <h2 id="open-title">OPEN</h2>
-          <p class="desc">강남 클럽 에이스는 365일 쉬는 날 없이 오픈 합니다. 클러빙에 참고 부탁드립니다.</p>
+          <h2 id="info-title">Visit Info</h2>
+          <p class="desc">월요일만 쉬고, 화요일부터 일요일까지 밤 11시부터 아침 9시까지 영업합니다. 신사역 4번 출구로 나와서 3분 정도 걸으면 됩니다. 예약은 카톡으로 날짜와 인원을 남겨주시면 박병규 MD가 자리 확인하고 바로 답드려요.</p>
         </div>
-        <div class="panel panel-pad open-card">
-          <div class="open-frame">
-            <picture>
-              <source srcset="assets/open.webp" type="image/webp">
-              <img src="assets/open.webp" width="1004" height="1343" loading="lazy" decoding="async" alt="365일 연중무휴 OPEN, CLUB ACE SEOUL 오픈 안내">
-            </picture>
-          </div>
+        <div class="panel info-card">
+          <ul class="info-list" aria-label="에이스 클럽 예약 안내 및 오시는 길 이미지">
+            <li class="info-item"><figure><picture><img src="assets/reservation-guide.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="ACE CLUB SEOUL 예약 안내, 예약 채널과 문의 방법 및 박병규 MD 답변 후 예약 확정"></picture><figcaption><span>01</span>예약 안내</figcaption></figure></li>
+            <li class="info-item"><figure><picture><img src="assets/directions-guide.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="ACE CLUB SEOUL 오시는 길, 신사역 4번 출구 도보 약 3분, 서울 서초구 강남대로 597 B1, 화~일 23:00~09:00 영업, 월요일 휴무"></picture><figcaption><span>02</span>오시는 길</figcaption></figure></li>
+            <li class="info-item"><figure><picture><img src="assets/location-map.webp" width="1080" height="1920" loading="lazy" decoding="async" alt="ACE CLUB SEOUL 위치 지도, 신사역 사거리 4번 출구에서 클럽 에이스까지 도보 경로"></picture><figcaption><span>03</span>지도</figcaption></figure></li>
+          </ul>
+          <p class="info-hint">옆으로 밀어서 더 보기 →</p>
         </div>
       </div>
     </section>
