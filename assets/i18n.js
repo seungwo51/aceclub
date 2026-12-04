@@ -21,7 +21,7 @@
     ['PEOPLE','','ピープル','现场','บรรยากาศ'],
     ['PRICE','','料金','价格','ราคา'],
     ['MAP','','マップ','座位图','แผนผัง'],
-    ['OPEN','','営業','营业','เวลาเปิด'],
+    ['INFO','','インフォ','信息','ข้อมูล'],
     ['LOCATION','','アクセス','位置','ที่ตั้ง'],
     ['QNA','','Q&A','问答','ถาม-ตอบ'],
 
@@ -149,6 +149,15 @@
      '所示金额和演出标准仅供参考，可能因现场情况、星期、活动、库存及预订区域而有所不同。',
      'ราคาและเกณฑ์การแสดงที่ระบุเป็นเพียงข้อมูลอ้างอิง อาจเปลี่ยนแปลงตามสถานการณ์หน้างาน วัน อีเวนต์ สต็อก และโซนที่จอง'],
 
+    /* 30만원 세트 */
+    ['가성비 세트','Value Set','お得セット','超值套餐','เซ็ตคุ้มค่า'],
+    ['30만원','KRW 300,000','30万ウォン','30万韩元','300,000 วอน'],
+    ['보드카(볼스 핑크), 데킬라, 샴페인 한 병씩 들어갑니다.','One bottle each of vodka (Bols Pink), tequila and champagne.','ウォッカ(ボルス ピンク)、テキーラ、シャンパンが1本ずつ入ります。','伏特加(Bols Pink)、龙舌兰、香槟各一瓶。','วอดก้า (Bols Pink) เตกีล่า และแชมเปญ อย่างละ 1 ขวด'],
+    ['그날 남은 자리에 따라 달라질 수 있어서, 오시기 전에 카톡이나 문자로 한 번 물어봐 주세요.','It depends on what tables are left that night, so drop us a message on KakaoTalk or SMS before you come.','当日の空席状況によって変わることがあるので、来店前にカカオトークかSMSで一度お問い合わせください。','会根据当天剩余座位有所变动，来之前请先通过KakaoTalk或短信问一下。','ขึ้นอยู่กับโต๊ะที่เหลือในคืนนั้น ก่อนมากรุณาทักถามทาง KakaoTalk หรือ SMS ก่อน'],
+    ['화 · 수 · 목 · 일','Tue · Wed · Thu · Sun','火 · 水 · 木 · 日','周二 · 周三 · 周四 · 周日','อังคาร · พุธ · พฤหัสฯ · อาทิตย์'],
+    ['스페이스 · 힙존','Space · Hip Zone','スペース · ヒップゾーン','Space · Hip区','โซน Space · Hip'],
+    ['토요일','Saturday','土曜日','周六','วันเสาร์'],
+
     /* DJ */
     ['DJ Line-up','','DJラインナップ','DJ阵容','ไลน์อัพ DJ'],
     ['금일 DJ라인업(타임테이블)입니다. 일정은 현장 운영, 이벤트, DJ 사정에 따라 일부 조정될 수 있으며, 특별한 이벤트가 있다면 별도로 공지하고 있습니다.',
@@ -181,12 +190,17 @@
      '电音通道 N10-1 · 电音次主区 N15-18 · 电音超主区 N27-35 · 电音王座 N70-80',
      'ทางเดินอิเล็ก N10-1 · กึ่งเมนอิเล็ก N15-18 · ซูเปอร์เมนอิเล็ก N27-35 · ที่นั่งคิงอิเล็ก N70-80'],
 
-    /* Open */
-    ['강남 클럽 에이스는 365일 쉬는 날 없이 오픈 합니다. 클러빙에 참고 부탁드립니다.',
-     'Gangnam Club ACE is open 365 days a year with no days off. Plan your night accordingly.',
-     '江南クラブACEは365日休まず営業しています。クラビングのご参考にしてください。',
-     '江南夜店ACE全年365天无休营业，欢迎参考安排。',
-     'คลับ ACE กังนัมเปิดทุกวันตลอด 365 วันไม่มีวันหยุด'],
+    /* Info (예약 안내 · 오시는 길) */
+    ['Visit Info','','来店案内','到店指南','ข้อมูลการมาเยือน'],
+    ['월요일만 쉬고, 화요일부터 일요일까지 밤 11시부터 아침 9시까지 영업합니다. 신사역 4번 출구로 나와서 3분 정도 걸으면 됩니다. 예약은 카톡으로 날짜와 인원을 남겨주시면 박병규 MD가 자리 확인하고 바로 답드려요.',
+     'We’re open Tuesday through Sunday, 11 PM to 9 AM, and closed on Mondays. Take Exit 4 at Sinsa Station and it’s about a 3-minute walk. To book, just send your date and group size on KakaoTalk and MD Park Byeong-gyu will check the tables and get back to you.',
+     '月曜日だけお休みで、火曜日から日曜日まで夜11時から朝9時まで営業しています。新沙駅4番出口から歩いて3分ほどです。ご予約はカカオトークで日付と人数を送っていただければ、パク・ビョンギュMDが席を確認してすぐにお返事します。',
+     '每周一休息，周二至周日晚上11点营业到早上9点。从新沙站4号出口出来步行约3分钟即到。预订请通过KakaoTalk留下日期和人数，Park Byeong-gyu MD 确认座位后会尽快回复。',
+     'ปิดเฉพาะวันจันทร์ เปิดวันอังคารถึงวันอาทิตย์ ตั้งแต่ 5 ทุ่มถึง 9 โมงเช้า ออกทางออก 4 สถานี Sinsa เดินประมาณ 3 นาที จองได้ทาง KakaoTalk แค่ส่งวันที่และจำนวนคน แล้ว MD ปาร์ค บย็องกยู จะเช็กโต๊ะและตอบกลับทันที'],
+    ['예약 안내','Booking','予約案内','预订方式','การจอง'],
+    ['오시는 길','Getting here','アクセス','交通路线','การเดินทาง'],
+    ['지도','Map','地図','地图','แผนที่'],
+    ['옆으로 밀어서 더 보기 →','Swipe for more →','横にスワイプしてもっと見る →','左右滑动查看更多 →','ปัดเพื่อดูเพิ่ม →'],
 
     /* Location */
     ['Location','','アクセス','位置','ที่ตั้ง'],
@@ -279,13 +293,17 @@
     ['ACE CLUB SEOUL 샴페인 세트 메뉴 및 가격표','ACE CLUB SEOUL champagne set menu and prices','ACE CLUB SEOUL シャンパンセット メニューと料金','ACE CLUB SEOUL 香槟套餐菜单及价格','เมนูและราคาเซ็ตแชมเปญ ACE CLUB SEOUL'],
     ['ACE CLUB SEOUL 스와로브스키 에디션 아르망디 가격 안내','ACE CLUB SEOUL Armand de Brignac Swarovski edition price','ACE CLUB SEOUL アルマン・ド・ブリニャック スワロフスキー エディション料金','ACE CLUB SEOUL 黑桃A施华洛世奇版价格','ราคา Armand de Brignac รุ่น Swarovski ACE CLUB SEOUL'],
     ['연출 가이드','Effects guide','演出ガイド','演出指南','คู่มือการแสดง'],
-    ['2026년 5월 19일 화요일 ACE CLUB SEOUL DJ 라인업 타임테이블','ACE CLUB SEOUL DJ line-up timetable, Tue May 19 2026','2026年5月19日(火) ACE CLUB SEOUL DJラインナップ タイムテーブル','2026年5月19日周二 ACE CLUB SEOUL DJ阵容时间表','ตารางไลน์อัพ DJ ACE CLUB SEOUL อังคาร 19 พ.ค. 2026'],
+    ['2026년 12월 4일 금요일 ACE CLUB SEOUL NIGHT SHIFT DJ 라인업 타임테이블','ACE CLUB SEOUL NIGHT SHIFT DJ line-up timetable, Fri Dec 4 2026','2026年12月4日(金) ACE CLUB SEOUL NIGHT SHIFT DJラインナップ タイムテーブル','2026年12月4日周五 ACE CLUB SEOUL NIGHT SHIFT DJ阵容时间表','ตารางไลน์อัพ DJ NIGHT SHIFT ACE CLUB SEOUL ศุกร์ 4 ธ.ค. 2026'],
+    ['ACE CLUB SEOUL 스페셜 이벤트 세트 30만원, 보드카(볼스 핑크)·데킬라·샴페인 각 1병','ACE CLUB SEOUL special event set KRW 300,000: one bottle each of vodka (Bols Pink), tequila and champagne','ACE CLUB SEOUL スペシャルイベントセット 30万ウォン：ウォッカ(ボルス ピンク)・テキーラ・シャンパン 各1本','ACE CLUB SEOUL 特别活动套餐 30万韩元：伏特加(Bols Pink)、龙舌兰、香槟各1瓶','เซ็ตอีเวนต์พิเศษ ACE CLUB SEOUL 300,000 วอน: วอดก้า (Bols Pink) เตกีล่า และแชมเปญ อย่างละ 1 ขวด'],
     ['ACE CLUB SEOUL 조판 지도, C존 D존 R존 T존 및 BAR DJ 위치 안내','ACE CLUB SEOUL table map: C, D, R, T zones, BAR and DJ locations','ACE CLUB SEOUL 座席マップ：C・D・R・Tゾーン、BAR・DJの位置','ACE CLUB SEOUL 座位图：C、D、R、T区及吧台、DJ位置','แผนผังโต๊ะ ACE CLUB SEOUL: โซน C D R T และตำแหน่ง BAR DJ'],
     ['에이스 클럽 플로어 및 테이블 구역 실사 이미지','ACE CLUB floor and table zone photos','ACE CLUB フロア・テーブルエリア実写','ACE CLUB 舞池及卡座区实拍','ภาพจริงฟลอร์และโซนโต๊ะ ACE CLUB'],
     ['이전 플로어 사진','Previous floor photo','前のフロア写真','上一张场地照片','ภาพฟลอร์ก่อนหน้า'],
     ['다음 플로어 사진','Next floor photo','次のフロア写真','下一张场地照片','ภาพฟลอร์ถัดไป'],
     ['플로어 사진 선택','Select floor photo','フロア写真を選択','选择场地照片','เลือกภาพฟลอร์'],
-    ['365일 연중무휴 OPEN, CLUB ACE SEOUL 오픈 안내','Open 365 days a year — CLUB ACE SEOUL hours','365日年中無休 OPEN、CLUB ACE SEOUL 営業案内','全年无休 OPEN，CLUB ACE SEOUL 营业信息','เปิดทุกวันตลอดปี CLUB ACE SEOUL'],
+    ['에이스 클럽 예약 안내 및 오시는 길 이미지','ACE CLUB reservation and directions images','ACE CLUB 予約案内・アクセス画像','ACE CLUB 预订及交通指南图片','ภาพการจองและการเดินทาง ACE CLUB'],
+    ['ACE CLUB SEOUL 예약 안내, 예약 채널과 문의 방법 및 박병규 MD 답변 후 예약 확정','ACE CLUB SEOUL reservations: booking channels, how to inquire, and confirmation after MD Park Byeong-gyu replies','ACE CLUB SEOUL 予約案内：予約チャネル・問い合わせ方法、パク・ビョンギュMDの返信後に予約確定','ACE CLUB SEOUL 预订指南：预订渠道、咨询方式，Park Byeong-gyu MD 回复后确认预订','การจอง ACE CLUB SEOUL: ช่องทางจอง วิธีสอบถาม และยืนยันหลัง MD ปาร์ค บย็องกยู ตอบกลับ'],
+    ['ACE CLUB SEOUL 오시는 길, 신사역 4번 출구 도보 약 3분, 서울 서초구 강남대로 597 B1, 화~일 23:00~09:00 영업, 월요일 휴무','ACE CLUB SEOUL directions: about 3 minutes on foot from Sinsa Station Exit 4, B1, 597 Gangnam-daero, Seocho-gu, Seoul; open Tue–Sun 23:00–09:00, closed Mondays','ACE CLUB SEOUL アクセス：新沙駅4番出口から徒歩約3分、ソウル瑞草区江南大路597 B1、火～日 23:00～09:00営業、月曜定休','ACE CLUB SEOUL 交通：新沙站4号出口步行约3分钟，首尔瑞草区江南大路597号B1，周二至周日 23:00~09:00 营业，周一休息','การเดินทาง ACE CLUB SEOUL: เดินจากสถานี Sinsa ทางออก 4 ประมาณ 3 นาที, B1, 597 Gangnam-daero, Seocho-gu, Seoul เปิดอังคาร–อาทิตย์ 23:00–09:00 ปิดวันจันทร์'],
+    ['ACE CLUB SEOUL 위치 지도, 신사역 사거리 4번 출구에서 클럽 에이스까지 도보 경로','ACE CLUB SEOUL location map: walking route from Sinsa Station intersection Exit 4 to Club ACE','ACE CLUB SEOUL 位置地図：新沙駅交差点4番出口からクラブACEまでの徒歩ルート','ACE CLUB SEOUL 位置地图：从新沙站十字路口4号出口步行至ACE夜店的路线','แผนที่ ACE CLUB SEOUL: เส้นทางเดินจากแยกสถานี Sinsa ทางออก 4 ถึงคลับ ACE'],
     ['ACE CLUB SEOUL 위치 표시','ACE CLUB SEOUL location','ACE CLUB SEOUL 所在地','ACE CLUB SEOUL 位置','ตำแหน่ง ACE CLUB SEOUL'],
     ['하단 고정 예약 문의','Reservation contact','予約お問い合わせ','预订咨询','ติดต่อจอง'],
     ['에이스 클럽 문자 문의','ACE CLUB SMS inquiry','ACE CLUB SMSで問い合わせ','ACE CLUB 短信咨询','สอบถาม ACE CLUB ทาง SMS'],
