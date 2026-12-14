@@ -17,7 +17,7 @@
 - 카카오톡 오픈채팅: https://open.kakao.com/me/Pbk428
 - 위챗(WeChat) ID: Pbk428
 - 왓츠앱(WhatsApp): https://wa.me/821072433101
-- 인스타그램: https://www.instagram.com/park_ace_club (@park_ace_club)
+- 인스타그램: https://www.instagram.com/clubace_park/ (@clubace_park)
 - 메인 페이지 하단 고정 버튼 4개: 문자문의 · 카톡문의 · 위챗문의(ID 팝업) · 왓츠앱문의
 
 ## 메인 페이지 구조 (https://aceclub.co.kr/)
